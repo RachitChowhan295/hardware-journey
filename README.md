@@ -1,0 +1,1 @@
+Learning digital electronics, verilog, computer architecture, hardware, etc.
